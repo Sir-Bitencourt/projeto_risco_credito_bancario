@@ -1,0 +1,44 @@
+Probabilidade de um banco falir por estado
+
+Sobre o conjunto de dados
+
+Probabilidade/Quantidade de falência bancária dependendo do estado desde a década de 2000
+Visualização em Tableau Quantidade - https://lnkd.in/dDP-wjd5
+
+Visualização em Tableau Probability - https://lnkd.in/dAz-6Z7j
+
+Estudo feito a partir de dados do FDIC.gov (570 bancos foram analisados/45 estados americanos foram contabilizados entre 2000-Out.2024)
+Ferramentas
+
+Planilhas Google > Organização de dados
+
+SQL > Ajuste e procura assertiva, aplicação para formar tabelas.csv
+
+R > Pré-visualização dos dados em gráficos e cálculo de probabilidade
+
+Tableau > Data Viz para digestão dos dados.
+
+Resultados
+
+Top 3 estados com mais falências
+
+-Geórgia 93
+
+-Flórida 76
+
+-Illinois 69
+
+Probabilidade de ocorrência nestes estados
+
+-Geórgia 16,3%
+
+-Flórida 13,3%
+
+-Illinois 12,1%
+
+Percepções:
+- Existe algum fator implícito nestes estados para tal probabilidade? (legislação do estado, tipos de créditos, crédito interbancário, margem dos créditos)
+
+- Índice de inadimplência elevado? Qual motivo? Segmento das empresas PJ e perfil da PF?
+
+- Comprar tesouraria de bancos desses estados, Risco x Retorno?
